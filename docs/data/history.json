@@ -669,5 +669,16 @@
     "npmLastWeek": 170850,
     "stars": 377,
     "forks": 72
+  },
+  {
+    "day": "2026-12-02",
+    "at": "2026-12-02T02:37:18.378Z",
+    "dau": null,
+    "wau": null,
+    "mau": null,
+    "installs": null,
+    "npmLastWeek": 182401,
+    "stars": 381,
+    "forks": 72
   }
 ]
