@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T22:57:49.564Z",
+  "generatedAt": "2026-12-25T06:04:31.288Z",
   "heartbeat": null,
   "heartbeatError": "DSH_HB_STATS_KEY not set; skipping heartbeat stats (npm/repo data still refreshed)",
   "npm": {
     "package": "dsh-remote",
-    "checkedAt": "2026-12-24T22:57:49.046Z",
+    "checkedAt": "2026-12-25T06:04:30.836Z",
     "latest": "2.1.2",
     "lastWeek": 161267,
     "lastMonth": 657226,
@@ -134,9 +134,9 @@
     "note": "npm daily counts have reporting gaps; zero-value days are flagged and are not real zero usage."
   },
   "repo": {
-    "stars": 484,
+    "stars": 486,
     "forks": 88,
-    "openIssues": 24,
-    "pushedAt": "2026-12-24T15:41:50Z"
+    "openIssues": 4,
+    "pushedAt": "2026-12-25T03:20:11Z"
   }
 }
