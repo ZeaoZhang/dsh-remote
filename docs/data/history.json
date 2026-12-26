@@ -936,13 +936,13 @@
   },
   {
     "day": "2026-12-26",
-    "at": "2026-12-26T05:56:19.432Z",
+    "at": "2026-12-26T13:08:43.580Z",
     "dau": null,
     "wau": null,
     "mau": null,
     "installs": null,
-    "npmLastWeek": 162769,
-    "stars": 491,
+    "npmLastWeek": 172259,
+    "stars": 492,
     "forks": 89
   }
 ]
