@@ -1,18 +1,14 @@
 {
-  "generatedAt": "2026-12-28T06:41:06.528Z",
+  "generatedAt": "2026-12-28T22:30:20.459Z",
   "heartbeat": null,
   "heartbeatError": "DSH_HB_STATS_KEY not set; skipping heartbeat stats (npm/repo data still refreshed)",
   "npm": {
     "package": "dsh-remote",
-    "checkedAt": "2026-12-28T06:41:06.122Z",
-    "latest": "2.2.1",
-    "lastWeek": 184363,
-    "lastMonth": 684218,
+    "checkedAt": "2026-12-28T22:30:20.052Z",
+    "latest": "2.4.0",
+    "lastWeek": 194750,
+    "lastMonth": 703743,
     "daily": [
-      {
-        "day": "2026-11-27",
-        "downloads": 13310
-      },
       {
         "day": "2026-11-28",
         "downloads": 21601
@@ -128,15 +124,19 @@
       {
         "day": "2026-12-26",
         "downloads": 24207
+      },
+      {
+        "day": "2026-12-27",
+        "downloads": 32835
       }
     ],
     "zeroDays": [],
     "note": "npm daily counts have reporting gaps; zero-value days are flagged and are not real zero usage."
   },
   "repo": {
-    "stars": 498,
-    "forks": 89,
-    "openIssues": 3,
-    "pushedAt": "2026-12-28T06:33:31Z"
+    "stars": 500,
+    "forks": 90,
+    "openIssues": 2,
+    "pushedAt": "2026-12-28T22:24:33Z"
   }
 }
