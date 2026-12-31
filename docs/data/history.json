@@ -991,13 +991,13 @@
   },
   {
     "day": "2026-12-31",
-    "at": "2026-12-31T06:26:05.527Z",
+    "at": "2026-12-31T19:52:44.138Z",
     "dau": null,
     "wau": null,
     "mau": null,
     "installs": null,
-    "npmLastWeek": 277087,
-    "stars": 510,
-    "forks": 95
+    "npmLastWeek": 331161,
+    "stars": 511,
+    "forks": 94
   }
 ]
